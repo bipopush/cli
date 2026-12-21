@@ -1,0 +1,37 @@
+{
+  "name": "@bipopush/cli",
+  "version": "0.3.4",
+  "description": "BipoPush CLI — log in and publish releases",
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "BipoPush <contact@bipopush.com> (https://bipopush.com)",
+  "homepage": "https://bipopush.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bipopush/cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bipopush/cli/issues",
+    "email": "contact@bipopush.com"
+  },
+  "keywords": [
+    "react-native",
+    "expo",
+    "ota",
+    "over-the-air",
+    "code-push",
+    "cli"
+  ],
+  "bin": {
+    "bipopush": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
