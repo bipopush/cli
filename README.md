@@ -15,12 +15,15 @@ npx @bipopush/cli setup     # install the SDK and the native lines
 npx @bipopush/cli release   # publish a JavaScript update
 ```
 
+Or let one command walk you through all of it: `npx @bipopush/cli wizard`.
+
 Installed as a dev dependency, the binary is `bipopush`. Requires Node 20+.
 
 ## Commands
 
 | Command | What it does |
 |---|---|
+| `wizard` | Step by step: sign in, register the app, set it up, try an update on a simulator and release |
 | `login` | Sign in. `logout` and `whoami` also exist |
 | `init` | Detect Expo or React Native, create the app, optionally create a signing key, write your keys into the project |
 | `setup` | Install [`@bipopush/react-native`](https://github.com/bipopush/react-native), add the native lines and the update hook |
