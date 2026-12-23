@@ -1,6 +1,6 @@
 {
   "name": "@bipopush/cli",
-  "version": "0.3.6",
+  "version": "0.3.7",
   "description": "BipoPush CLI: ship over-the-air (OTA) updates to React Native and Expo apps, without waiting for App Store and Google Play approval.",
   "type": "module",
   "license": "SEE LICENSE IN LICENSE",

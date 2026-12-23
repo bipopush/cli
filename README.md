@@ -2,7 +2,7 @@
 
 # @bipopush/cli
 
-[![npm version](https://img.shields.io/npm/v/@bipopush/cli.svg?label=npm)](https://www.npmjs.com/package/@bipopush/cli) [![sdk version](https://img.shields.io/npm/v/@bipopush/react-native.svg?label=sdk)](https://www.npmjs.com/package/@bipopush/react-native) [![Docs](https://img.shields.io/badge/docs-app.bipopush.com-lightgrey.svg)](https://app.bipopush.com/docs) [![License: BipoPush](https://img.shields.io/badge/license-BipoPush-lightgrey.svg)](LICENSE)
+[![npm version](https://img.shields.io/npm/v/@bipopush/cli.svg?label=npm)](https://www.npmjs.com/package/@bipopush/cli) [![sdk version](https://img.shields.io/npm/v/@bipopush/react-native.svg?label=sdk)](https://www.npmjs.com/package/@bipopush/react-native) [![Docs](https://img.shields.io/badge/docs-bipopush.com-lightgrey.svg)](https://bipopush.com/docs) [![License: BipoPush](https://img.shields.io/badge/license-BipoPush-lightgrey.svg)](LICENSE)
 
 Command line for [BipoPush](https://bipopush.com): over-the-air (OTA) updates for React Native and Expo apps, without waiting for App Store and Google Play approval.
 
@@ -30,7 +30,7 @@ Also: `doctor` (checks the setup), `rollout`, `disable` (rollback), `promote`, `
 
 ## More
 
-- Docs: https://app.bipopush.com/docs
+- Docs: https://bipopush.com/docs
 - For AI coding agents: https://bipopush.com/llms-full.txt
 - Website: https://bipopush.com · contact@bipopush.com
 
