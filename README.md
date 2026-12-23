@@ -9,13 +9,30 @@ Command line for [BipoPush](https://bipopush.com): over-the-air (OTA) updates fo
 Free up to 1,000 monthly active devices, with no card. 50,000 devices cost $20 a month, about 90% less than EAS Update (public prices, December 2026). [See the plans](https://bipopush.com/#pricing).
 
 ```bash
+npx @bipopush/cli wizard
+```
+
+Run it in your app's folder. It signs you in, registers the app, sets it up and lets you try an update on a simulator. Stop whenever you want: it continues where you left off.
+
+From then on, publish an update whenever your JavaScript changes:
+
+```bash
+npx @bipopush/cli release
+```
+
+<details>
+<summary>Prefer separate commands?</summary>
+
+```bash
 npx @bipopush/cli login     # sign in with your browser
 npx @bipopush/cli init      # register the app (once per project)
 npx @bipopush/cli setup     # install the SDK and the native lines
 npx @bipopush/cli release   # publish a JavaScript update
 ```
 
-Or let one command walk you through all of it: `npx @bipopush/cli wizard`.
+Use these in scripts and AI agents too: the wizard needs a person at the terminal.
+
+</details>
 
 Installed as a dev dependency, the binary is `bipopush`. Requires Node 20+.
 
